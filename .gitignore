@@ -1,0 +1,11 @@
+data/*.laz
+data/*.las
+data/processed/*.npy
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
+outputs/viewscape_field_10m.csv
+outputs/viewscape_field_5m.csv
+outputs/01_park_overview.png
+outputs/isovist_polygons.png
+outputs/viewscape_maps_final.png
